@@ -1,0 +1,63 @@
+Catatan P07
+
+Nama	: Ranum Anggita Prima Guntoro
+NIM	: 2604024
+Kelas	: 1 Teknologi Informasi
+
+
+Post-Test P07
+1. Apa perbedaan HTML source dan DOM?
+
+HTML source merupakan kode HTML asli yang ditulis oleh developer. DOM merupakan representasi struktur HTML yang dibuat oleh browser sehingga elemen halaman dapat dibaca dan diubah menggunakan JavaScript.
+
+2. Mengapa querySelector() dapat menghasilkan null?
+
+Karena elemen dengan selector yang dicari tidak ditemukan di dalam dokumen HTML.
+
+Contoh:
+document.querySelector("#seatMessages");
+
+3. Mengapa nilai input perlu dikonversi menggunakan Number()?
+
+Karena nilai dari input HTML dibaca sebagai string. Number() digunakan untuk mengubahnya menjadi angka agar dapat dilakukan perhitungan dan validasi numerik.
+
+4. Apa perbedaan event submit dan input?
+
+Event submit dijalankan ketika pengguna mengirimkan form. Event input dijalankan ketika pengguna mengubah nilai pada kolom input.
+
+5. Apa fungsi event.preventDefault()?
+
+Untuk mencegah perilaku bawaan browser, seperti halaman yang melakukan reload ketika form dikirimkan.
+
+6. Apa fungsi textContent?
+
+textContent digunakan untuk membaca atau mengubah teks di dalam elemen HTML. Pada project ini, textContent digunakan untuk menampilkan informasi ketersediaan kursi.
+
+7. Apa fungsi classList?
+
+classList digunakan untuk menambah atau menghapus class pada elemen HTML. Pada project ini digunakan untuk mengubah tampilan status menjadi neutral, success, atau error.
+
+8. Mengapa pengujian nilai 13 dan 14 penting?
+
+Karena sisa kursi tersedia adalah 13. Nilai 13 harus diterima karena masih sesuai dengan batas ketersediaan, sedangkan nilai 14 harus ditolak karena melebihi jumlah kursi yang tersedia.
+
+9. Bagaimana cara memeriksa masalah ketika selector menghasilkan null?
+
+Memeriksa kembali ID atau selector pada HTML dan mencocokkannya dengan selector pada JavaScript. Setelah itu, melihat Console pada DevTools untuk menemukan pesan error.
+
+10. Jelaskan urutan proses ketika pengguna mengirimkan form.
+
+JavaScript mendeteksi event submit, mencegah halaman reload, membaca nilai input, mengubah nilai menjadi angka, melakukan validasi, memeriksa ketersediaan kursi, kemudian memperbarui pesan dan class pada elemen DOM.
+
+REFLEKSI P07
+1. Apa hal baru yang saya pelajari pada praktikum P07?
+
+Saya mempelajari cara menggunakan DOM untuk menghubungkan JavaScript dengan HTML, membaca input pengguna, melakukan validasi, serta mengubah isi dan tampilan halaman secara dinamis.
+
+2. Kesulitan apa yang saya alami selama praktikum?
+
+Kesulitan yang saya alami adalah menemukan kesalahan pada selector, memahami fungsi event.preventDefault(), dan memastikan tipe data input sudah sesuai. Kesulitan tersebut dapat diatasi dengan memeriksa kode dan menggunakan Console pada DevTools.
+
+3. Apa yang akan saya kembangkan pada praktikum selanjutnya?
+
+Saya ingin mengembangkan kemampuan JavaScript dengan mempelajari localStorage dan CRUD agar data yang dimasukkan pengguna dapat disimpan, ditampilkan, diubah, dan dihapus tanpa harus menggunakan database terlebih dahulu.

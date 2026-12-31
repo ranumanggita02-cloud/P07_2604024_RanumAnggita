@@ -1,0 +1,220 @@
+* {   box-sizing: border-box; 
+}   body {   margin: 0; 
+  font-family: Arial, sans-serif;   color: #1f2937;   background: #f5f7fa; 
+  line-height: 1.6; 
+}   
+/* P5.2 - Responsive Image */
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+/* P5.2 - Fluid Container */
+main {
+  width: min(92%, 900px);
+  max-width: 100%;
+  margin: 0 auto;
+  padding: 2rem 0 3rem;
+}
+h1, h2, h3 { 
+  color: #17365d; 
+  line-height: 1.2; 
+}   h1 { 
+  font-size: 2rem; 
+  margin-bottom: 0.5rem; 
+}   h2 { 
+  margin-top: 2rem; 
+  margin-bottom: 0.75rem; 
+}   p {   margin-top: 0; 
+} 
+header {
+  background: #17365d;
+color: white;
+  padding: 2rem 4%;
+}
+  header h1 {
+color: white
+}
+/* P5.3 - Flex Layout Adaptif */
+nav {
+  background: white;
+  padding: 0.75rem 4%;
+  border-bottom: 1px solid #dbe2ea;
+
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  align-items: center;
+}
+  nav a { 
+  color: #17365d;
+  font-weight: 700;
+  text-decoration: none;
+  margin-right: 1rem;
+}
+nav a:hover { 
+  text-decoration: underline;
+}
+footer {
+  background: #e9eef5;
+  padding: 1.25rem 4%;
+}
+
+.card {
+  background: white;
+  border: 1px solid #dbe2ea;
+  border-radius: 10px;
+  padding: 1.25rem;
+  margin-bottom: 1rem;
+}
+
+section p {
+  color: #374151;
+}
+
+.highlight {
+  color: #0b6b3a;
+}
+
+#tentang p {
+  color: #8b1e3f;
+}
+
+.note {
+  border-left: 4px solid #17365d;
+}
+.note {
+  border-left-color: #c07a00;
+}
+/* Warna untuk tulisan highlight */
+.highlight {
+    color: blue;
+}
+
+/* Warna untuk paragraf di dalam tentang */
+#tentang p {
+    color: black;
+}
+/* P5.3 - Flex Layout Adaptif */
+
+.card {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    flex: 1 1 250px;
+    min-width: 0;
+}
+/* P5.4 - Media Query */
+
+/* Tampilan tablet */
+@media (max-width: 768px) {
+
+    header {
+        padding: 1.5rem 4%;
+    }
+
+    main {
+        width: 92%;
+    }
+
+    nav {
+        gap: 0.75rem;
+    }
+
+    h1 {
+        font-size: 1.75rem;
+    }
+}
+
+/* Tampilan HP */
+@media (max-width: 480px) {
+
+    header {
+        padding: 1rem 4%;
+    }
+
+    nav {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.5rem;
+    }
+
+    nav a {
+        margin-right: 0;
+    }
+
+    h1 {
+        font-size: 1.5rem;
+    }
+
+    main {
+        width: 92%;
+        padding-top: 1rem;
+    }
+
+    .card {
+        width: 100%;
+    }
+
+    footer {
+        padding: 1rem 4%;
+    }
+}
+/* P5.6 - Final Responsive Check */
+html {
+    max-width: 100%;
+}
+
+body {
+    max-width: 100%;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+.card {
+    min-width: 0;
+    overflow-wrap: break-word;
+}
+/* P5.6 - Responsive Quality Gate */
+html {
+    scroll-behavior: smooth;
+}
+
+figure {
+    max-width: 100%;
+    margin: 1rem 0;
+}
+
+figcaption {
+    font-size: 0.9rem;
+    color: #555;
+}
+
+.card {
+    overflow-wrap: break-word;
+}
+
+
+/* Tampilan status pengecekan kursi */
+.status {
+    padding: 0.75rem 1rem;
+    border-radius: 0.75rem;
+    border: 1px solid currentColor;
+}
+
+.status.neutral {
+    opacity: 0.8;
+}
+
+.status.success {
+    font-weight: 700;
+    color: rgb(69, 232, 69);
+}
+
+.status.error {
+    font-weight: 700;
+    color: rgb(223, 66, 66);
+}
